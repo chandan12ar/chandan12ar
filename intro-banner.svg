@@ -5,28 +5,25 @@
       <stop offset="50%" stop-color="#d4af37"/>
       <stop offset="100%" stop-color="#e8c964"/>
     </linearGradient>
-    <style>
-      text {
-        font-family: 'Segoe UI', 'Fira Code', Consolas, Arial, sans-serif;
-        font-size: 24px; font-weight: 700;
-        fill: url(#g);
-        opacity: 0;
-      }
-      .l1 { animation: cycle 12s linear infinite; }
-      .l2 { animation: cycle 12s linear infinite 4s; }
-      .l3 { animation: cycle 12s linear infinite 8s; }
-      @keyframes cycle {
-        0%   { opacity: 0; transform: translateY(8px); }
-        4%   { opacity: 1; transform: translateY(0); }
-        29%  { opacity: 1; transform: translateY(0); }
-        33%  { opacity: 0; transform: translateY(-8px); }
-        100% { opacity: 0; }
-      }
-      .cursor { animation: blink 1s steps(1) infinite; fill: #d4af37; opacity: 1; }
-      @keyframes blink { 50% { opacity: 0; } }
-      .rule { stroke: #d4af37; stroke-width: 2; opacity: .5; }
-    </style>
   </defs>
+  <style>
+    text {
+      font-family: 'Segoe UI', 'Fira Code', Consolas, Arial, sans-serif;
+      font-size: 24px; font-weight: 700;
+      fill: url(#g);
+    }
+    .l1 { opacity: 1; animation: cycle 12s linear infinite; }
+    .l2 { opacity: 0; animation: cycle 12s linear infinite 4s; }
+    .l3 { opacity: 0; animation: cycle 12s linear infinite 8s; }
+    @keyframes cycle {
+      0%   { opacity: 0; }
+      4%   { opacity: 1; }
+      29%  { opacity: 1; }
+      33%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .rule { stroke: #d4af37; stroke-width: 2; opacity: .5; }
+  </style>
   <line class="rule" x1="40" y1="10" x2="560" y2="10"/>
   <text class="l1" x="300" y="44" text-anchor="middle">AI Engineer · Agentic AI &amp; Multi-Agent Systems</text>
   <text class="l2" x="300" y="44" text-anchor="middle">LLM · RAG · MCP · PWA builder</text>
