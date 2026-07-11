@@ -1,0 +1,113 @@
+<svg width="340" height="520" viewBox="0 0 340 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9e6a8"/>
+      <stop offset="30%" stop-color="#e8c964"/>
+      <stop offset="55%" stop-color="#d4af37"/>
+      <stop offset="80%" stop-color="#c19a2e"/>
+      <stop offset="100%" stop-color="#e8c964"/>
+    </linearGradient>
+    <linearGradient id="goldEdge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="100%" stop-color="#8a6d1d"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ringGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="70%" stop-color="#1a1f35"/>
+      <stop offset="100%" stop-color="#2d3660"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <clipPath id="cardClip">
+      <path d="M170 10 L288 36 Q306 40 306 60 L306 418 Q306 446 281 456 L191 500 Q170 510 149 500 L59 456 Q34 446 34 418 L34 60 Q34 40 52 36 Z"/>
+    </clipPath>
+    <style>
+      .shineSweep { animation: sweep 4.5s ease-in-out infinite; }
+      @keyframes sweep {
+        0%   { transform: translateX(-360px) skewX(-18deg); }
+        45%  { transform: translateX(420px) skewX(-18deg); }
+        100% { transform: translateX(420px) skewX(-18deg); }
+      }
+      .pulse { animation: pulse 2.6s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.75; }
+      }
+      .spark { animation: tw 3s ease-in-out infinite; }
+      .spark.d1 { animation-delay: .8s; }
+      .spark.d2 { animation-delay: 1.6s; }
+      @keyframes tw {
+        0%, 100% { opacity: 0; }
+        50% { opacity: 1; }
+      }
+      .floaty { animation: floaty 5s ease-in-out infinite; }
+      @keyframes floaty {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-4px); }
+      }
+      text { font-family: 'Segoe UI', 'Arial Black', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- card body -->
+  <g class="floaty">
+    <path d="M170 10 L288 36 Q306 40 306 60 L306 418 Q306 446 281 456 L191 500 Q170 510 149 500 L59 456 Q34 446 34 418 L34 60 Q34 40 52 36 Z"
+          fill="url(#gold)" stroke="url(#goldEdge)" stroke-width="3" filter="url(#soft)"/>
+
+    <g clip-path="url(#cardClip)">
+      <!-- subtle inner pattern -->
+      <circle cx="170" cy="150" r="150" fill="#ffffff" opacity="0.06"/>
+      <circle cx="170" cy="150" r="105" fill="#ffffff" opacity="0.05"/>
+
+      <!-- rating block -->
+      <g class="pulse">
+        <text x="78" y="106" text-anchor="middle" font-size="52" font-weight="800" fill="#1a1f35">94</text>
+        <text x="78" y="130" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f35" letter-spacing="1">AI ENG</text>
+      </g>
+      <rect x="58" y="140" width="40" height="3" rx="1.5" fill="#1a1f35" opacity="0.6"/>
+      <text x="78" y="164" text-anchor="middle" font-size="13" font-weight="800" fill="#1a1f35" letter-spacing="2">IND</text>
+      <!-- lightning bolt (club) -->
+      <path d="M80 176 L70 194 L77 194 L72 210 L88 189 L80 189 L86 176 Z" fill="#1a1f35"/>
+
+      <!-- avatar monogram -->
+      <circle cx="205" cy="140" r="60" fill="url(#ringGlow)" stroke="#1a1f35" stroke-width="4"/>
+      <circle cx="205" cy="140" r="60" fill="none" stroke="#fff3c4" stroke-width="1.5" opacity="0.7"/>
+      <text x="205" y="158" text-anchor="middle" font-size="46" font-weight="800" fill="#e8c964">CA</text>
+
+      <!-- name -->
+      <rect x="60" y="238" width="220" height="2.5" rx="1" fill="#1a1f35" opacity="0.45"/>
+      <text x="170" y="278" text-anchor="middle" font-size="30" font-weight="800" fill="#1a1f35" letter-spacing="2">CHANDAN AR</text>
+      <rect x="60" y="294" width="220" height="2.5" rx="1" fill="#1a1f35" opacity="0.45"/>
+
+      <!-- stats -->
+      <g font-size="20" font-weight="800" fill="#1a1f35">
+        <text x="92" y="332">95</text><text x="122" y="332" font-size="15" font-weight="600" opacity="0.85">PYT</text>
+        <text x="92" y="366">93</text><text x="122" y="366" font-size="15" font-weight="600" opacity="0.85">LLM</text>
+        <text x="92" y="400">91</text><text x="122" y="400" font-size="15" font-weight="600" opacity="0.85">RAG</text>
+        <text x="192" y="332">94</text><text x="222" y="332" font-size="15" font-weight="600" opacity="0.85">AGT</text>
+        <text x="192" y="366">89</text><text x="222" y="366" font-size="15" font-weight="600" opacity="0.85">MCP</text>
+        <text x="192" y="400">88</text><text x="222" y="400" font-size="15" font-weight="600" opacity="0.85">OPS</text>
+      </g>
+      <rect x="168" y="314" width="2" height="94" rx="1" fill="#1a1f35" opacity="0.4"/>
+
+      <!-- footer -->
+      <text x="170" y="438" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1f35" letter-spacing="1.5" opacity="0.85">AGENTIC AI · MULTI-AGENT SYSTEMS</text>
+      <text x="170" y="460" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1f35" letter-spacing="1.5" opacity="0.7">BENGALURU · INDIA</text>
+
+      <!-- shine sweep -->
+      <rect class="shineSweep" x="0" y="-20" width="120" height="560" fill="url(#shine)"/>
+    </g>
+
+    <!-- sparkles -->
+    <g fill="#fffbe8">
+      <path class="spark" d="M52 52 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5 Z"/>
+      <path class="spark d1" d="M286 210 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 Z"/>
+      <path class="spark d2" d="M64 300 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2 Z"/>
+    </g>
+  </g>
+</svg>
