@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="intro-banner.svg" width="600" alt="AI Engineer · Agentic AI & Multi-Agent Systems" />
+<img src="intro-banner.svg?v=2" width="600" alt="AI Engineer · Agentic AI & Multi-Agent Systems" />
 
 <img src="https://komarev.com/ghpvc/?username=chandan12ar&color=d4af37&style=flat&label=Profile+views" alt="profile views" />
 
